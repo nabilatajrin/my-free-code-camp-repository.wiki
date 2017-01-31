@@ -1,5 +1,8 @@
 ## Say Hello to HTML Elements
-jjjj
+HTML elements are written with a start tag, with an end tag, with the content in between:
+<tagname>content</tagname> 
+The HTML element is everything from the start tag to the end tag:
+<p>My first HTML paragraph.</p>
 
 ##  Headline with the h2 Element
 jjj
