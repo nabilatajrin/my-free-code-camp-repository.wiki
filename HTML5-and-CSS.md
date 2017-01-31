@@ -5,7 +5,7 @@ HTML elements are written with a start tag, with an end tag, with the content in
 
 The HTML element is everything from the start tag to the end tag:
 
-`<p>My first HTML paragraph.</p>`
+Code: `<h1>Hello World</h1>`
 
 Most HTML elements have an opening tag and a closing tag.
 
@@ -19,7 +19,6 @@ Closing tags look like this:
 
 Note that the only difference between opening tags and closing tags is that closing tags have a slash after their opening angle bracket.
 
-Code: `<h1>Hello World</h1>`
 
 ##  Headline with the h2 Element
 jjj
