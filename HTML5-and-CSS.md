@@ -4,3 +4,113 @@ jjjj
 ##  Headline with the h2 Element
 jjj
 test going on
+
+## Inform with the Paragraph Element Complete
+
+## Uncomment HTML Complete
+
+## Comment out HTML Complete
+
+## Fill in the Blank with Placeholder Text Complete
+
+## Delete HTML Elements Complete
+
+## Change the Color of Text Complete
+
+## Use CSS Selectors to Style Elements Complete
+
+## Use a CSS Class to Style an Element Complete
+
+## Style Multiple Elements with a CSS Class Complete
+
+## Change the Font Size of an Element Complete
+
+## Set the Font Family of an Element
+
+## Import a Google Font Complete
+
+## Specify How Fonts Should Degrade Complete
+
+## Add Images to your Website Complete
+
+## Size your Images Complete
+
+## Add Borders Around your Elements Complete
+
+## Add Rounded Corners with a Border Radius Complete
+
+## Make Circular Images with a Border Radius Complete
+
+## Link to External Pages with Anchor Elements Complete
+
+## Nest an Anchor Element within a Paragraph Complete
+
+## Make Dead Links using the Hash Symbol Complete
+
+## Turn an Image into a Link Complete
+
+## Create a Bulleted Unordered List Complete
+
+## Create an Ordered List Complete
+
+## Create a Text Field Complete
+
+## Add Placeholder Text to a Text Field Complete
+
+## Create a Form Element Complete
+
+## Add a Submit Button to a Form Complete
+
+## Use HTML5 to Require a Field Complete
+
+## Create a Set of Radio Buttons Complete
+
+## Create a Set of Checkboxes Complete
+
+## Check Radio Buttons and Checkboxes by Default Complete
+
+## Nest Many Elements within a Single Div Element Complete
+
+## Give a Background Color to a Div Element Complete
+
+## Set the ID of an Element Complete
+
+## Use an ID Attribute to Style an Element Complete
+
+## Adjusting the Padding of an Element Complete
+
+## Adjust the Margin of an Element Complete
+
+## Add a Negative Margin to an Element Complete
+
+## Add Different Padding to Each Side of an Element Complete
+
+## Add Different Margins to Each Side of an Element Complete
+
+## Use Clockwise Notation to Specify the Padding of an Element Incomplete
+
+## Use Clockwise Notation to Specify the Margin of an Element Incomplete
+
+## Style the HTML Body Element Incomplete
+
+## Inherit Styles from the Body Element Incomplete
+
+## Prioritize One Style Over Another Incomplete
+
+## Override Styles in Subsequent CSS Incomplete
+
+## Override Class Declarations by Styling ID Attributes Incomplete
+
+## Override Class Declarations with Inline Styles Incomplete
+
+## Override All Other Styles by using Important Incomplete
+
+## Use Hex Code for Specific Colors Incomplete
+
+## Use Hex Code to Mix Colors Incomplete
+
+## Use Abbreviated Hex Code Incomplete
+
+## Use RGB values to Color Elements Incomplete
+
+## Use RGB to Mix Colors
