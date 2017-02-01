@@ -1,4 +1,4 @@
-## Say Hello to HTML Elements
+## 1. Say Hello to HTML Elements
 HTML elements are written with a start tag, with an end tag, with the content in between:
 
 `<tagname>content</tagname> `
@@ -20,7 +20,7 @@ Closing tags look like this:
 Note that the only difference between opening tags and closing tags is that closing tags have a slash after their opening angle bracket.
 
 
-##  Headline with the h2 Element
+## 2.  Headline with the h2 Element
 
 The h2 element you enter will create an h2 element on the website.
 
@@ -33,7 +33,7 @@ There are also h3, h4, h5 and h6 elements to indicate different and new sections
 `<h2>CatPhotoApp</h2>`
 
 
-## Inform with the Paragraph Element Complete
+## 3. Inform with the Paragraph Element Complete
 
 
 
