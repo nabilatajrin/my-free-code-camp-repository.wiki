@@ -1,6 +1,6 @@
 Welcome to the My-freeCodeCamp-Repository wiki! Here I'm going to briefly store everything I'm learning from freeCodeCamp.
 
-# **Front End Development Certificatio**
+# **Front End Development Certification**
 
 
 ## A. HTML5 and CSS
