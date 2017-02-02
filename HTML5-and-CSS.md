@@ -33,7 +33,7 @@ There are also h3, h4, h5 and h6 elements to indicate different and new sections
 `<h2>CatPhotoApp</h2>`
 
 
-##  Inform with the Paragraph Element Complete
+##  Inform with the Paragraph Element
 
 p elements are the preferred element for normal-sized paragraph text on websites. P is short for "paragraph".
 
@@ -47,14 +47,14 @@ Create a p element below your h2 element, and give it the text "Hello Paragraph"
 `<h2>CatPhotoApp</h2>`
 `<p>Hello Paragraph</p>`
 
-## Uncomment HTML Complete
+## Uncomment HTML
 
 Commenting is a way that you can leave comments within your code without affecting the code itself.
 
 Commenting is also a convenient way to make code inactive without having to delete it entirely.
 
 
-## Comment out HTML Complete
+## Comment out HTML
 
 Remember that in order to start a comment, you need to use <!-- and to end a comment, you need to use -->
 
@@ -70,8 +70,7 @@ Comment out your h1 element and your p element, but leave your h2 element uncomm
 `<p>Hello Paragraph</p>`
 `-->`
 
-## Fill in the Blank with Placeholder Text Complete
-
+## Fill in the Blank with Placeholder Text
 Web developers traditionally use lorem ipsum text as placeholder text. The 'lorem ipsum' text is randomly scraped from a famous passage by Cicero of Ancient Rome.
 
 Lorem ipsum text has been used as placeholder text by typesetters since the 16th century, and this tradition continues on the web.
@@ -86,7 +85,7 @@ Replace the text inside your p element with the first few words of this kitty ip
 
 `<p>Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>`
 
-## Delete HTML Elements Complete
+## Delete HTML Elements
 
 Let's remove the unnecessary elements so we can start building our CatPhotoApp.
 
@@ -96,7 +95,7 @@ Delete your h1 element so we can simplify our view.
 
 `<p>Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>`
 
-## Change the Color of Text Complete
+## Change the Color of Text
 
 Now let's change the color of some of our text.
 
@@ -114,7 +113,7 @@ Change your h2 element's style so that its text color is red.
 
 `<p>Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>`
 
-## Use CSS Selectors to Style Elements Complete
+## Use CSS Selectors to Style Elements
 
 With CSS, there are hundreds of CSS properties that you can use to change the way an element looks on your page.
 
@@ -146,7 +145,7 @@ Delete your h2 element's style attribute and instead create a CSS style element.
 `<p>  Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.`
 `</p>`
 
-## Use a CSS Class to Style an Element Complete
+## Use a CSS Class to Style an Element
 
 Classes are reusable styles that can be added to HTML elements.
 
@@ -185,7 +184,7 @@ Give your h2 element the class attribute with a value of 'red-text'.
   Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.
 `</p>`
 
-## Style Multiple Elements with a CSS Class Complete
+## Style Multiple Elements with a CSS Class
 
 Remember that you can attach classes to HTML elements by using class="your-class-here" within the relevant element's opening tag.
 
@@ -211,7 +210,7 @@ Apply the red-text class to your h2 and p elements.
 
 `<p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>`
 
-## Change the Font Size of an Element Complete
+## Change the Font Size of an Element 
 
 Font size is controlled by the font-size CSS property, like this:
 
