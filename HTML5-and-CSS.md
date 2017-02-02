@@ -495,43 +495,1041 @@ Program:
 
 ## Add Rounded Corners with a Border Radius 
 
+Your cat photo currently has sharp corners. We can round out those corners with a CSS property called border-radius.
+
+You can specify a border-radius with pixels. Give your cat photo a border-radius of 10px.
+
+Note: this waypoint allows for multiple possible solutions. For example, you may add border-radius to either the .thick-green-border class or .smaller-image class.
+
+`<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">`
+`<style>`
+  `.red-text {`
+   ` color: red;`
+  `}`
+
+ ` h2 {`
+   ` font-family: Lobster, Monospace;`
+  `}`
+
+ ` p {`
+   ` font-size: 16px;`
+   ` font-family: Monospace;`
+ ` }`
+
+  `.thick-green-border {`
+   ` border-color: green;`
+   ` border-width: 10px;`
+   ` border-style: solid;`
+   ` border-radius: 10px;`
+ ` }`
+
+  `.smaller-image {`
+  `  width: 100px;`
+ ` }`
+`</style>`
+
+`<h2 class="red-text">CatPhotoApp</h2>`
+
+`<img class="smaller-image thick-green-border" src="https://bit.ly/fcc-relaxing-cat" alt="A cute orange cat lying on its back. ">`
+
+`<p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>`
+`<p class="red-text">Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.</p>`
+
+## Make Circular Images with a Border Radius
+
+In addition to pixels, you can also specify a border-radius using a percentage.
+
+Give your cat photo a border-radius of 50%.
+
+`<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">`
+`<style>`
+  `.red-text {`
+  `  color: red;`
+`  }`
+
+ ` h2 {`
+   ` font-family: Lobster, Monospace;`
+`  }`
+
+ ` p {`
+   ` font-size: 16px;`
+  `  font-family: Monospace;`
+ ` }`
+
+  `.thick-green-border {`
+  `  border-color: green;`
+ `   border-width: 10px;`
+   ` border-style: solid;`
+  `  border-radius: 50%;`
+ ` }`
+
+ ` .smaller-image {`
+  `  width: 100px;`
+ ` }`
+`</style>`
+
+`<h2 class="red-text">CatPhotoApp</h2>`
+
+`<img class="smaller-image thick-green-border" src="https://bit.ly/fcc-relaxing-cat" alt="A cute orange cat lying on its back. ">`
+
+`<p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>`
+`<p class="red-text">Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.</p>`
+
+## Link to External Pages with Anchor Elements 
+
+a elements, also known as anchor elements, are used to link to content outside of the current page.
+
+Here's an example:
+
+`<p>Here's a <a href="http://freecodecamp.com"> link to Free Code Camp</a> for you to follow.</p>`
+
+Create an a element that links to http://freecatphotoapp.com and has "cat photos" as its anchor text.
+
+`<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">`
+`<style>`
+  `.red-text {`
+   ` color: red;`
+ ` }`
+
+`  h2 {`
+  `  font-family: Lobster, Monospace;`
+ ` }`
+
+ ` p {`
+   ` font-size: 16px;`
+   ` font-family: Monospace;`
+ ` }`
+
+  `.thick-green-border {`
+   ` border-color: green;`
+   ` border-width: 10px;`
+   ` border-style: solid;`
+   ` border-radius: 50%;`
+ ` }`
+
+  `.smaller-image {`
+    `width: 100px;`
+ ` }`
+`</style>`
+
+`<h2 class="red-text">CatPhotoApp</h2>`
+
+`<img class="smaller-image thick-green-border" src="https://bit.ly/fcc-relaxing-cat" alt="A cute orange cat lying on its back. ">`
+
+`<p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>`
+
+`<p>Here's a <a href="http://freecatphotoapp.com"> cat photos</a> for you to follow.</p>`
+
+`<p class="red-text">Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.</p>`
+
+## Nest an Anchor Element within a Paragraph
+
+Here's an example:
+
+`<p>Here's a <a href="https://freecodecamp.com"> link to Free Code Camp</a> for you to follow.</p>`
+
+Nesting just means putting one element inside of another element.
+
+Now nest your existing a element within a new p element (just after the existing h2 element) so that the surrounding paragraph says "View more cat photos", but where only "cat photos" is a link, and the rest of the text is plain text.
+
+`<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">`
+`<style>`
+  `.red-text {`
+   ` color: red;`
+ ` }`
+
+  `h2 {`
+    `font-family: Lobster, Monospace;`
+  `}`
+
+  `p {`
+    `font-size: 16px;`
+   ` font-family: Monospace;`
+`  }`
+
+ ` .thick-green-border {`
+  `  border-color: green;`
+  `  border-width: 10px;`
+  `  border-style: solid;`
+   ` border-radius: 50%;`
+ ` }`
+
+ ` .smaller-image {`
+   ` width: 100px;`
+ ` }`
+`</style>`
+
+`<h2 class="red-text">CatPhotoApp</h2>`
+
+`<p>Here's a <a href="https://freecodecamp.com"> <a href="http://www.freecatphotoapp.com">cat photos</a>link to Free Code Camp</a> for you to follow. View more </p>`
 
 
-## Make Circular Images with a Border Radius Complete
+`<img class="smaller-image thick-green-border" src="https://bit.ly/fcc-relaxing-cat" alt="A cute orange cat lying on its back. ">`
 
-## Link to External Pages with Anchor Elements Complete
+`<p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>`
+`<p class="red-text">Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.</p>`
 
-## Nest an Anchor Element within a Paragraph Complete
+## Make Dead Links using the Hash Symbol
 
-## Make Dead Links using the Hash Symbol Complete
+Sometimes you want to add a elements to your website before you know where they will link.
 
-## Turn an Image into a Link Complete
+This is also handy when you're changing the behavior of a link using jQuery, which we'll learn about later.
 
-## Create a Bulleted Unordered List Complete
+Replace the value of your a element's href attribute with a #, also known as a hash symbol, to turn it into a dead link.
 
-## Create an Ordered List Complete
+`<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">`
+`<style>`
+ ` .red-text {`
+  `  color: red;`
+ ` }`
 
-## Create a Text Field Complete
+ ` h2 {`
+   ` font-family: Lobster, Monospace;`
+ ` }`
 
-## Add Placeholder Text to a Text Field Complete
+ ` p {`
+  `  font-size: 16px;`
+   ` font-family: Monospace;`
+ ` }`
 
-## Create a Form Element Complete
+ ` .thick-green-border {`
+   ` border-color: green;`
+  `  border-width: 10px;`
+   ` border-style: solid;`
+   ` border-radius: 50%;`
+ ` }`
 
-## Add a Submit Button to a Form Complete
+  `.smaller-image {`
+  `  width: 100px;`
+ ` }`
+`</style>`
 
-## Use HTML5 to Require a Field Complete
+`<h2 class="red-text">CatPhotoApp</h2>`
 
-## Create a Set of Radio Buttons Complete
+`<p>Click here for <a href="#">cat photos</a>.</p>`
 
-## Create a Set of Checkboxes Complete
+`<img class="smaller-image thick-green-border" src="https://bit.ly/fcc-relaxing-cat" alt="A cute orange cat lying on its back. ">`
 
-## Check Radio Buttons and Checkboxes by Default Complete
+`<p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>`
+`<p class="red-text">Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.</p>`
 
-## Nest Many Elements within a Single Div Element Complete
+## Turn an Image into a Link 
 
-## Give a Background Color to a Div Element Complete
+You can make elements into links by nesting them within an a element.
 
-## Set the ID of an Element Complete
+Nest your image within an a element. Here's an example:
+
+`<a href="#"><img src="https://bit.ly/fcc-running-cats" alt="Three kittens running towards the camera. "></a>`
+
+Remember to use # as your a element's href property in order to turn it into a dead link.
+
+Place the existing image element within an anchor element.
+
+`<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">`
+`<style>`
+`  .red-text {`
+`    color: red;`
+`  }`
+
+`  h2 {`
+`    font-family: Lobster, Monospace;`
+`  }`
+
+`  p {`
+`    font-size: 16px;`
+`    font-family: Monospace;`
+`  }`
+
+`  .thick-green-border {`
+`    border-color: green;`
+`    border-width: 10px;`
+`    border-style: solid;`
+`    border-radius: 50%;`
+`  }`
+
+`  .smaller-image {`
+`    width: 100px;`
+`  }`
+`</style>`
+
+`<h2 class="red-text">CatPhotoApp</h2>`
+
+`<p>Click here for <a href="#"><img class="smaller-image thick-green-border" src="https://bit.ly/fcc-relaxing-cat" alt="A cute orange cat lying on its back. "></a>.</p>`
+
+
+`<p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>`
+`<p class="red-text">Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.</p>`
+
+## Create a Bulleted Unordered List 
+
+HTML has a special element for creating unordered lists, or bullet point-style lists.
+
+Unordered lists start with a `<ul>` element. Then they contain some number of `<li>` elements.
+
+For example: 
+
+  `  <ul>`
+   `   <li>milk</li>`
+    `  <li>cheese</li>`
+  `  </ul>`
+
+would create a bullet point-style list of "milk" and "cheese".
+
+Remove the last two p elements and create an unordered list of three things that cats love at the bottom of the page.
+
+`<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">`
+`<style>`
+`  .red-text {`
+`    color: red;`
+`  }`
+
+`  h2 {`
+`    font-family: Lobster, Monospace;`
+`  }`
+
+`  p {`
+ `   font-size: 16px;`
+`    font-family: Monospace;`
+ ` }`
+
+ ` .thick-green-border {`
+  `  border-color: green;`
+  `  border-width: 10px;`
+ `   border-style: solid;`
+ `   border-radius: 50%;`
+ ` }`
+
+`  .smaller-image {`
+`    width: 100px;`
+`  }`
+`</style>`
+
+`<h2 class="red-text">CatPhotoApp</h2>`
+
+`<p>Click here for <a href="#">cat photos</a>.</p>`
+
+`<a href="#"><img class="smaller-image thick-green-border" src="https://bit.ly/fcc-relaxing-cat" alt="A cute orange cat lying on its back. "></a>`
+
+`<ul>`
+ ` <li>milk</li>`
+  `<li>fish</li>`
+ ` <li>sleep</li>`
+`</ul>`
+
+## Create an Ordered List 
+
+HTML has a special element for creating ordered lists, or numbered-style lists.
+
+Ordered lists start with a `<ol>` element. Then they contain some number of `<li>` elements.
+
+For example:
+
+   ` <ol>`
+    `  <li>Garfield</li>`
+    `  <li>Sylvester</li>`
+   ` </ol>`
+
+would create a numbered list of "Garfield" and "Sylvester".
+
+Create an ordered list of the top 3 things cats hate the most.
+
+`<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">`
+`<style>`
+ ` .red-text {`
+`    color: red;`
+`  }`
+
+`h2 {`
+   ` font-family: Lobster, Monospace;`
+  `}`
+
+ ` p {`
+ `   font-size: 16px;`
+ `   font-family: Monospace;`
+`  }`
+
+ ` .thick-green-border {`
+  `  border-color: green;`
+  `  border-width: 10px;`
+ `   border-style: solid;`
+  `  border-radius: 50%;`
+ ` }`
+
+ ` .smaller-image {`
+   ` width: 100px;`
+`  }`
+`</style>`
+
+`<h2 class="red-text">CatPhotoApp</h2>`
+
+`<p>Click here for <a href="#">cat photos</a>.</p>`
+
+`<a href="#"><img class="smaller-image thick-green-border" alt="A cute orange cat lying on its back. " src="https://bit.ly/fcc-relaxing-cat"></a>`
+
+`<p>Top 3 things cats hate:</p>`
+`<ol>`
+ ` <li>cat nip</li>`
+ ` <li>laser pointers</li>`
+  `<li>lasagna</li>`
+`</ol>`
+
+`<p>Things cats love:</p>`
+`<ul>`
+`  <li>cat nip</li>`
+`  <li>laser pointers</li>`
+ ` <li>lasagna</li>`
+`</ul>`
+`<p>Top 3 things cats hate:</p>`
+
+## Create a Text Field
+
+Now let's create a web form.
+
+Text inputs are a convenient way to get input from your user.
+
+You can create one like this:
+
+`<input type="text">`
+
+Note that input elements are self-closing.
+
+Create an input element of type text below your lists.
+
+`<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">`
+`<style>`
+ ` .red-text {`
+  `  color: red;`
+`  }`
+
+ ` h2 {`
+  `  font-family: Lobster, Monospace;`
+ ` }`
+
+ ` p {`
+ `   font-size: 16px;`
+ `   font-family: Monospace;`
+ ` }`
+
+ ` .thick-green-border {`
+ `   border-color: green;`
+ `   border-width: 10px;`
+ `   border-style: solid;`
+ `   border-radius: 50%;`
+`  }`
+
+`  .smaller-image {`
+`    width: 100px;`
+`  }`
+`</style>`
+
+`<h2 class="red-text">CatPhotoApp</h2>`
+
+`<p>Click here for <a href="#">cat photos</a>.</p>`
+
+`<a href="#"><img class="smaller-image thick-green-border" alt="A cute orange cat lying on its back. " src="https://bit.ly/fcc-relaxing-cat"></a>`
+
+`<p>Things cats love:</p>`
+`<ul>`
+ ` <li>cat nip</li>`
+ ` <li>laser pointers</li>`
+ ` <li>lasagna</li>`
+`</ul>`
+`<p>Top 3 things cats hate:</p>`
+`<ol>`
+ ` <li>flea treatment</li>`
+ ` <li>thunder</li>`
+  `<li>other cats</li>`
+`</ol>`
+
+`<input type="text">`
+
+
+## Add Placeholder Text to a Text Field
+
+Your placeholder text is what appears in your text input before your user has input anything.
+
+You can create placeholder text like so:
+
+`<input type="text" placeholder="this is placeholder text">`
+
+Set the placeholder value of your text input to "cat photo URL".
+
+`<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">`
+`<style>`
+ ` .red-text {`
+  `  color: red;`
+ ` }`
+
+`  h2 {`
+ `   font-family: Lobster, Monospace;`
+`  }`
+
+`  p {`
+  `  font-size: 16px;`
+  `  font-family: Monospace;`
+`  }`
+
+  `.thick-green-border {`
+ `   border-color: green;`
+  `  border-width: 10px;`
+ `   border-style: solid;`
+`    border-radius: 50%;`
+`  }`
+
+`  .smaller-image {`
+ `   width: 100px;`
+`  }`
+`</style>`
+
+`<h2 class="red-text">CatPhotoApp</h2>`
+
+`<p>Click here for <a href="#">cat photos</a>.</p>`
+
+`<a href="#"><img class="smaller-image thick-green-border" alt="A cute orange cat lying on its back. " src="https://bit.ly/fcc-relaxing-cat"></a>`
+
+`<p>Things cats love:</p>`
+`<ul>`
+ ` <li>cat nip</li>`
+ ` <li>laser pointers</li>`
+`  <li>lasagna</li>`
+`</ul>`
+`<p>Top 3 things cats hate:</p>`
+`<ol>`
+ ` <li>flea treatment</li>`
+ ` <li>thunder</li>`
+ ` <li>other cats</li>`
+`</ol>`
+`<input type="text" placeholder="cat photo URL">`
+
+## Create a Form Element
+
+You can build web forms that actually submit data to a server using nothing more than pure HTML. You can do this by specifying an action on your form element.
+
+For example:
+
+`<form action="/url-where-you-want-to-submit-form-data"></form>`
+
+Nest your text field in a form element. Add the action="/submit-cat-photo" attribute to this form element.
+
+`<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">`
+`<style>`
+`  .red-text {`
+ `   color: red;`
+`  }`
+
+`  h2 {`
+`    font-family: Lobster, Monospace;`
+`  }`
+
+ ` p {`
+  `  font-size: 16px;`
+ `   font-family: Monospace;`
+`  }`
+
+`  .thick-green-border {`
+`    border-color: green;`
+ `   border-width: 10px;`
+`    border-style: solid;`
+  `  border-radius: 50%;`
+`  }`
+
+`  .smaller-image {`
+ `   width: 100px;`
+`  }`
+`</style>`
+
+`<h2 class="red-text">CatPhotoApp</h2>`
+
+`<p>Click here for <a href="#">cat photos</a>.</p>`
+
+`<a href="#"><img class="smaller-image thick-green-border" alt="A cute orange cat lying on its back. " `src="https://bit.ly/fcc-relaxing-cat"></a>
+
+`<p>Things cats love:</p>`
+`<ul>`
+ ` <li>cat nip</li>`
+ ` <li>laser pointers</li>`
+ ` <li>lasagna</li>`
+`</ul>`
+`<p>Top 3 things cats hate:</p>`
+`<ol>`
+`  <li>flea treatment</li>`
+`  <li>thunder</li>`
+ ` <li>other cats</li>`
+`</ol>`
+
+`<form action="/submit-cat-photo"><input type="text" placeholder="cat photo URL"></form>`
+
+## Add a Submit Button to a Form 
+
+Let's add a submit button to your form. Clicking this button will send the data from your form to the URL you specified with your form's action attribute.
+
+Here's an example submit button:
+
+`<button type="submit">this button submits the form</button>`
+
+Add a submit button to your form element with type submit and "Submit" as its text.
+
+`<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">`
+`<style>`
+ ` .red-text {`
+  `  color: red;`
+ ` }`
+
+ ` h2 {`
+  `  font-family: Lobster, Monospace;`
+ ` }`
+
+ ` p {`
+  `  font-size: 16px;`
+  `  font-family: Monospace;`
+`  }`
+
+ ` .thick-green-border {`
+  `  border-color: green;`
+  `  border-width: 10px;`
+   ` border-style: solid;`
+  `  border-radius: 50%;`
+`  }`
+
+ ` .smaller-image {`
+  `  width: 100px;`
+ ` }`
+`</style>`
+
+`<h2 class="red-text">CatPhotoApp</h2>`
+
+`<p>Click here for <a href="#">cat photos</a>.</p>`
+
+`<a href="#"><img class="smaller-image thick-green-border" alt="A cute orange cat lying on its back. " src="https://bit.ly/fcc-relaxing-cat"></a>`
+
+`<p>Things cats love:</p>`
+`<ul>`
+ ` <li>cat nip</li>`
+`  <li>laser pointers</li>`
+ ` <li>lasagna</li>`
+`</ul>`
+`<p>Top 3 things cats hate:</p>`
+`<ol>`
+`  <li>flea treatment</li>`
+`  <li>thunder</li>`
+`  <li>other cats</li>`
+`</ol>`
+`<form action="/submit-cat-photo">`
+ ` <input type="text" placeholder="cat photo URL"><button type="submit">Submit</button>`
+`</form>`
+
+## Use HTML5 to Require a Field 
+
+You can require specific form fields so that your user will not be able to submit your form until he or she has filled them out.
+
+For example, if you wanted to make a text input field required, you can just add the word required within your input element, you would use: `<input type="text" required>`
+
+`<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">`
+`<style>`
+ ` .red-text {`
+   ` color: red;`
+ ` }`
+
+ ` h2 {`
+ `   font-family: Lobster, Monospace;`
+ ` }`
+
+`  p {`
+ `   font-size: 16px;`
+ `   font-family: Monospace;`
+`  }`
+
+ ` .thick-green-border {`
+ `   border-color: green;`
+ `   border-width: 10px;`
+ `   border-style: solid;`
+ `   border-radius: 50%;`
+`  }`
+
+ ` .smaller-image {`
+`    width: 100px;`
+`  }`
+`</style>`
+
+`<h2 class="red-text">CatPhotoApp</h2>`
+
+`<p>Click here for <a href="#">cat photos</a>.</p>`
+
+`<a href="#"><img class="smaller-image thick-green-border" alt="A cute orange cat lying on its back. " src="https://bit.ly/fcc-relaxing-cat"></a>`
+
+`<p>Things cats love:</p>`
+`<ul>`
+ ` <li>cat nip</li>`
+`  <li>laser pointers</li>`
+ ` <li>lasagna</li>`
+`</ul>`
+`<p>Top 3 things cats hate:</p>`
+`<ol>`
+`  <li>flea treatment</li>`
+`  <li>thunder</li>`
+`  <li>other cats</li>`
+`</ol>`
+`<form action="/submit-cat-photo">`
+ ` <input type="text" placeholder="cat photo URL" required>`
+ ` <button type="submit">Submit</button>`
+`</form>`
+
+## Create a Set of Radio Buttons
+
+You can use radio buttons for questions where you want the user to only give you one answer.
+
+Radio buttons are a type of input
+
+Each of your radio buttons should be nested within its own label element.
+
+All related radio buttons should have the same name attribute.
+
+Here's an example of a radio button:
+
+`<label><input type="radio" name="indoor-outdoor"> Indoor</label>`
+
+Add a pair of radio buttons to your form. One should have the option of indoor and the other should have the option of outdoor.
+
+`<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">`
+`<style>`
+ ` .red-text {`
+ `   color: brown;`
+ ` }`
+
+`  h2 {`
+  `  font-family: Lobster, Monospace;`
+ ` }`
+
+`  p {`
+ `   font-size: 16px;`
+ `   font-family: Monospace;`
+`  }`
+
+ ` .thick-green-border {`
+ `   border-color: green;`
+  `  border-width: 10px;`
+   ` border-style: solid;`
+  `  border-radius: 50%;`
+`  }`
+
+ ` .smaller-image {`
+ `  width: 100px;`
+ ` }`
+`</style>`
+
+`<h2 class="red-text">CatPhotoApp</h2>`
+
+`<p>Click here for <a href="#">cat photos</a>.</p>`
+
+`<a href="#"><img class="smaller-image thick-green-border" alt="A cute orange cat lying on its back. " src="https://bit.ly/fcc-relaxing-cat"></a>`
+
+`<p>Things cats love:</p>`
+`<ul>`
+ ` <li>cat nip</li>`
+  `<li>laser pointers</li>`
+`  <li>lasagna</li>`
+`</ul>`
+`<p>Top 3 things cats hate:</p>`
+`<ol>`
+ ` <li>flea treatment</li>`
+`  <li>thunder</li>`
+ ` <li>other cats</li>`
+`</ol>`
+
+`<label><input type="radio" name="indoor-outdoor"> Indoor</label>`
+`<label><input type="radio" name="indoor-outdoor"> Outdoor</label>`
+
+`<form action="/submit-cat-photo">`
+ ` <input type="text" placeholder="cat photo URL" required>`
+ ` <button type="submit">Submit</button>`
+`</form>`
+
+## Create a Set of Checkboxes 
+
+Forms commonly use checkboxes for questions that may have more than one answer.
+
+Checkboxes are a type of input
+
+Each of your checkboxes should be nested within its own label element.
+
+All related checkbox inputs should have the same name attribute.
+
+Here's an example of a checkbox:
+
+`<label><input type="checkbox" name="personality"> Loving</label>`
+
+Add to your form a set of three checkboxes. Each checkbox should be nested within its own label element. All three should share the name attribute of personality.
+
+`<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">`
+`<style>`
+ ` .red-text {`
+ `   color: red;`
+`  }`
+
+`  h2 {`
+   ` font-family: Lobster, Monospace;`
+`  }`
+
+ ` p {`
+  `  font-size: 16px;`
+  `  font-family: Monospace;`
+ ` }`
+
+ ` .thick-green-border {`
+  `  border-color: green;`
+  `  border-width: 10px;`
+  `  border-style: solid;`
+`    border-radius: 50%;`
+`  }`
+
+`  .smaller-image {`
+`    width: 100px;`
+ ` }`
+`</style>`
+
+`<h2 class="red-text">CatPhotoApp</h2>`
+
+`<p>Click here for <a href="#">cat photos</a>.</p>`
+
+`<a href="#"><img class="smaller-image thick-green-border" alt="A cute orange cat lying on its back. " src="https://bit.ly/fcc-relaxing-cat"></a>`
+
+`<p>Things cats love:</p>`
+`<ul>`
+ ` <li>cat nip</li>`
+ ` <li>laser pointers</li>`
+` <li>lasagna</li>`
+`</ul>`
+`<p>Top 3 things cats hate:</p>`
+`<ol>`
+ ` <li>flea treatment</li>`
+`  <li>thunder</li>`
+ ` <li>other cats</li>`
+`</ol>`
+`<form action="/submit-cat-photo">`
+`  <label><input type="radio" name="indoor-outdoor"> Indoor</label>`
+`  <label><input type="radio" name="indoor-outdoor"> Outdoor</label>`
+  
+ ` <label><input type="checkbox" name="personality"> Loving</label>`
+ ` <label><input type="checkbox" name="personality"> Loving</label>`
+ ` <label><input type="checkbox" name="personality"> Loving</label>`
+  
+`  <input type="text" placeholder="cat photo URL" required>`
+ ` <button type="submit">Submit</button>`
+`</form>`
+
+## Check Radio Buttons and Checkboxes by Default
+
+You can set a checkbox or radio button to be checked by default using the checked attribute.
+
+To do this, just add the word "checked" to the inside of an input element. For example:
+
+`<input type="radio" name="test-name" checked>`
+
+Set the first of your radio buttons and the first of your checkboxes to both be checked by default.
+
+`<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">`
+`<style>`
+`  .red-text {`
+`    color: red;`
+`  }`
+
+`  h2 {`
+ `   font-family: Lobster, Monospace;`
+`  }`
+
+`  p {`
+ `   font-size: 16px;`
+ `   font-family: Monospace;`
+`  }`
+
+ ` .thick-green-border {`
+ `   border-color: green;`
+ `   border-width: 10px;`
+ `   border-style: solid;`
+`    border-radius: 50%;`
+ ` }`
+
+`  .smaller-image {`
+  `  width: 100px;`
+`  }`
+`</style>`
+
+`<h2 class="red-text">CatPhotoApp</h2>`
+
+`<p>Click here for <a href="#">cat photos</a>.</p>`
+
+`<a href="#"><img class="smaller-image thick-green-border" alt="A cute orange cat lying on its back. " src="https://bit.ly/fcc-relaxing-cat"></a>`
+
+`<p>Things cats love:</p>`
+`<ul>`
+`  <li>cat nip</li>`
+ ` <li>laser pointers</li>`
+`  <li>lasagna</li>`
+`</ul>`
+`<p>Top 3 things cats hate:</p>`
+`<ol>`
+`  <li>flea treatment</li>`
+ ` <li>thunder</li>`
+`  <li>other cats</li>`
+`</ol>`
+`<form action="/submit-cat-photo">`
+ ` <label><input type="radio" name="indoor-outdoor" checked> Indoor</label>`
+`  <label><input type="radio" name="indoor-outdoor"> Outdoor</label>`
+ ` <label><input type="checkbox" name="personality" checked> Loving</label>`
+`  <label><input type="checkbox" name="personality"> Lazy</label>`
+`  <label><input type="checkbox" name="personality"> Energetic</label>`
+`  <input type="text" placeholder="cat photo URL" required>`
+`  <button type="submit">Submit</button>`
+`</form>`
+
+## Nest Many Elements within a Single Div Element 
+
+The div element, also known as a division element, is a general purpose container for other elements.
+
+The div element is probably the most commonly used HTML element of all. It's useful for passing the CSS of its own class declarations down to all the elements that it contains.
+
+Just like any other non-self-closing element, you can open a div element with `<div>` and close it on another line with `</div>`.
+
+Try putting your opening div tag above your "Things cats love" p element and your closing div tag after your closing ol tag so that both of your lists are within one div.
+
+Nest your "Things cats love" and "Things cats hate" lists all within a single div element.
+
+`<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">`
+`<style>`
+`  .red-text {`
+ `   color: red;`
+`  }`
+
+`  h2 {`
+  `  font-family: Lobster, Monospace;`
+`  }`
+
+`  p {`
+ `   font-size: 16px;`
+`    font-family: Monospace;`
+` }`
+
+`  .thick-green-border {`
+ `   border-color: green;`
+  `  border-width: 10px;`
+ `   border-style: solid;`
+ `   border-radius: 50%;`
+ ` }`
+
+`  .smaller-image {`
+`    width: 100px;`
+  `}`
+`</style>`
+
+`<h2 class="red-text">CatPhotoApp</h2>`
+
+`<p>Click here for <a href="#">cat photos</a>.</p>`
+
+`<a href="#"><img class="smaller-image thick-green-border" alt="A cute orange cat lying on its back. " src="https://bit.ly/fcc-relaxing-cat"></a>`
+
+`<div>`
+
+`<p>Things cats love:</p>`
+`<ul>`
+`  <li>cat nip</li>`
+`  <li>laser pointers</li>`
+`  <li>lasagna</li>`
+`</ul>`
+`<p>Top 3 things cats hate:</p>`
+`<ol>`
+ ` <li>flea treatment</li>`
+`  <li>thunder</li>`
+ ` <li>other cats</li>`
+`</ol>`
+
+`<form action="/submit-cat-photo">`
+ ` <label><input type="radio" name="indoor-outdoor" checked> Indoor</label>`
+ ` <label><input type="radio" name="indoor-outdoor"> Outdoor</label>`
+ ` <label><input type="checkbox" name="personality" checked> Loving</label>`
+ ` <label><input type="checkbox" name="personality"> Lazy</label>`
+`  <label><input type="checkbox" name="personality"> Energetic</label>`
+`  <input type="text" placeholder="cat photo URL" required>`
+`  <button type="submit">Submit</button>`
+`</form>`
+
+`</div>`
+
+## Give a Background Color to a Div Element 
+
+You can set an element's background color with the background-color property.
+
+For example, if you wanted an element's background color to be green, you'd put this within your style element:
+
+    `.green-background {`
+     ` background-color: green;`
+   ` }`
+
+Create a class called silver-background with the background-color of silver. Assign this class to your div element.
+
+`<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">`
+`<style>`
+ ` .red-text {`
+   ` color: red;`
+ ` }`
+
+ ` h2 {`
+ `   font-family: Lobster, Monospace;`
+`  }`
+
+ ` p {`
+  `  font-size: 16px;`
+`    font-family: Monospace;`
+ ` }`
+
+ ` .thick-green-border {`
+  `  border-color: green;`
+   ` border-width: 10px;`
+   ` border-style: solid;`
+   ` border-radius: 50%;`
+`  }`
+
+`  .smaller-image {`
+  `  width: 100px;`
+`  }`
+ ` .silver-background {`
+ `   background-color: silver;`
+ ` }`
+`</style>`
+
+`<h2 class="red-text">CatPhotoApp</h2>`
+
+`<p>Click here for <a href="#">cat photos</a>.</p>`
+
+`<a href="#"><img class="smaller-image thick-green-border" alt="A cute orange cat lying on its back. " src="https://bit.ly/fcc-relaxing-cat"></a>`
+
+`<div class="silver-background">`
+ ` <p>Things cats love:</p>`
+ ` <ul>`
+  `  <li>cat nip</li>`
+   ` <li>laser pointers</li>`
+   ` <li>lasagna</li>`
+ ` </ul>`
+`  <p>Top 3 things cats hate:</p>`
+ ` <ol>`
+  `  <li>flea treatment</li>`
+ `   <li>thunder</li>`
+  `  <li>other cats</li>`
+ ` </ol>`
+`</div>`
+
+`<form action="/submit-cat-photo">`
+`  <label><input type="radio" name="indoor-outdoor" checked> Indoor</label>`
+`  <label><input type="radio" name="indoor-outdoor"> Outdoor</label>`
+ ` <label><input type="checkbox" name="personality" checked> Loving</label>`
+ ` <label><input type="checkbox" name="personality"> Lazy</label>`
+ ` <label><input type="checkbox" name="personality"> Energetic</label>`
+ ` <input type="text" placeholder="cat photo URL" required>`
+  <button type="submit">Submit</button>`
+`</form>`
+
+## Set the ID of an Element
+
+
 
 ## Use an ID Attribute to Style an Element Complete
 
