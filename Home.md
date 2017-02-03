@@ -39,5 +39,6 @@ Welcome to the My-freeCodeCamp-Repository wiki! Here I'm going to briefly store 
 32. [Create a Set of Checkboxes](https://github.com/nabilatajrin/My-freeCodeCamp-Repository/wiki/HTML5-and-CSS#create-a-set-of-checkboxes)
 33. [Check Radio Buttons and Checkboxes by Default](https://github.com/nabilatajrin/My-freeCodeCamp-Repository/wiki/HTML5-and-CSS#check-radio-buttons-and-checkboxes-by-default)
 34. [Nest Many Elements within a Single Div Element](https://github.com/nabilatajrin/My-freeCodeCamp-Repository/wiki/HTML5-and-CSS#nest-many-elements-within-a-single-div-element)
-35. [Give a Background Color to a Div Element](https://github.com/nabilatajrin/My-freeCodeCamp-Repository/wiki/HTML5-and-CSS#nest-many-elements-within-a-single-div-element)
-36. 
+35. [Give a Background Color to a Div Element](https://github.com/nabilatajrin/My-freeCodeCamp-Repository/wiki/HTML5-and-CSS#give-a-background-color-to-a-div-element)
+36. [Set the ID of an Element](https://github.com/nabilatajrin/My-freeCodeCamp-Repository/wiki/HTML5-and-CSS#set-the-id-of-an-element)
+37. 
