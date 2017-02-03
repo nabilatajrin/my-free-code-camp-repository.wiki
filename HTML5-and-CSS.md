@@ -1,3 +1,5 @@
+
+***
 ## Say Hello to HTML Elements
 HTML elements are written with a start tag, with an end tag, with the content in between:
 
@@ -1570,3 +1572,6 @@ Create a class called silver-background with the background-color of silver. Ass
 ## Use RGB values to Color Elements Incomplete
 
 ## Use RGB to Mix Colors
+***
+
+***
