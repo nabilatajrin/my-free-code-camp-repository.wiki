@@ -16,3 +16,4 @@ Welcome to the My-freeCodeCamp-Repository wiki! Here I'm going to briefly store 
 10. [Use a CSS Class to Style an Element](https://github.com/nabilatajrin/My-freeCodeCamp-Repository/wiki/HTML5-and-CSS#use-a-css-class-to-style-an-element)
 11. [Style Multiple Elements with a CSS Class](https://github.com/nabilatajrin/My-freeCodeCamp-Repository/wiki/HTML5-and-CSS#style-multiple-elements-with-a-css-class)
 12. [Change the Font Size of an Element](https://github.com/nabilatajrin/My-freeCodeCamp-Repository/wiki/HTML5-and-CSS#change-the-font-size-of-an-element)
+13. [Set the Font Family of an Element](https://github.com/nabilatajrin/My-freeCodeCamp-Repository/wiki/HTML5-and-CSS#set-the-font-family-of-an-element)
